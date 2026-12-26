@@ -2,14 +2,19 @@ O Miroji é um espelho rápido e simples para a câmera frontal do seu telefone.
 
 Abra o app e veja imediatamente uma imagem ao vivo da câmera frontal — como se olhasse num espelho. Sem disparo, sem salvar, sem cadastro.
 
-Privado por design: nada é gravado, armazenado ou enviado para lugar nenhum. O Miroji pede apenas a permissão de câmera, e a imagem nunca sai do seu dispositivo.
+Privado por design: nada da sua câmera é gravado, armazenado ou enviado para lugar nenhum. O Miroji pede apenas a permissão de câmera, e a imagem nunca sai do seu dispositivo.
 
 Recursos:
 
 * Espelho instantâneo com a câmera frontal
+* Zoom com gesto de pinça para ver de perto
+* Deslize para o lado ou toque no botão para se ver como os outros veem você
+* Câmera traseira com botão de lanterna para ambientes escuros
+* Esconda os botões para ter a tela limpa e toque em qualquer lugar para trazê-los de volta
+* Lembra a imagem escolhida para cada câmera e se os botões estão escondidos
 * Sem anúncios, sem rastreadores, sem analytics
 * Não exige conta nem cadastro
-* Nada é gravado ou salvo
+* Nenhuma foto ou vídeo é gravado ou salvo
 * Interface limpa e mínima
 * Disponível em inglês, português, espanhol e japonês
 

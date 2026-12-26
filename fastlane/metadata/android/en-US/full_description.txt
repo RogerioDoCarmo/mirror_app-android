@@ -2,14 +2,19 @@ Miroji is a fast, simple mirror for your phone's front camera.
 
 Open it and you immediately see a live view from your front camera — just like looking into a mirror. No shutter, no saving, no sign-up.
 
-Private by design: nothing is ever recorded, stored, or sent anywhere. Miroji only asks for the camera permission, and the camera image never leaves your device.
+Private by design: nothing from your camera is recorded, stored, or sent anywhere. Miroji only asks for the camera permission, and the camera image never leaves your device.
 
 Features:
 
 * Instant live front-camera mirror
+* Pinch to zoom for a closer look
+* Swipe sideways or tap the button to see yourself the way others see you
+* Back camera with a flashlight button for dark rooms
+* Hide the buttons for a clean view, and tap anywhere to bring them back
+* Remembers the view you chose for each camera, and whether the buttons are hidden
 * No ads, no trackers, no analytics
 * No account or sign-up required
-* Nothing is recorded or saved
+* No photos or video are recorded or saved
 * Clean, minimal interface
 * Available in English, Portuguese, Spanish and Japanese
 
